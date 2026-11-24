@@ -1,7 +1,18 @@
 "use client";
 
-import { Card, Col, Collapse, Divider, Row, Typography } from "antd";
+import {
+  Card,
+  Col,
+  Collapse,
+  Divider,
+  Empty,
+  Input,
+  Row,
+  Typography,
+} from "antd";
 import { Column } from "@ant-design/plots";
+import { useDeferredValue, useMemo, useState } from "react";
+
 import alignmentJSON from "@/jsons/factions/alignment.json";
 import Faction from "@/components/factions/Factions";
 import GetCrumbs from "Comp/NavigationCrumb";
@@ -10,37 +21,93 @@ import { factionsData } from "@/lib/factions";
 
 const { Title } = Typography;
 
-// Shows all factions in one layout
+// Normalise text for case-insensitive and accent-insensitive searching.
+const normalise = (value: string) =>
+  value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+// Build the searchable index once when the module loads.
+const factionSearchIndex = [...factionsData]
+  .sort((a, b) => a.factionType.localeCompare(b.factionType))
+  .map((faction) => ({
+    faction,
+    searchFields: [
+      normalise(faction.factionName),
+      normalise((faction.factionAliases ?? []).join(" ")),
+      normalise(faction.factionHQ ?? ""),
+      normalise(faction.factionDeity ?? ""),
+      normalise((faction.factionAllies ?? []).join(" ")),
+      normalise((faction.factionEnemies ?? []).join(" ")),
+      normalise((faction.factionDetail ?? []).join(" ")),
+      normalise(
+        [
+          faction.factionType,
+          faction.factionProfessionReq ?? "",
+        ].join(" "),
+      ),
+    ],
+  }));
+
 function AllFactions() {
-  const sortedData = [...factionsData].sort((a, b) =>
-    a.factionType.localeCompare(b.factionType),
-  );
+  const [searchQuery, setSearchQuery] = useState("");
+
+  const deferredQuery = useDeferredValue(normalise(searchQuery.trim()));
+
+  const filteredData = useMemo(() => {
+    if (!deferredQuery) return factionSearchIndex;
+  
+    return factionSearchIndex
+      .map((entry) => ({
+        ...entry,
+        priority: entry.searchFields.findIndex((field) =>
+          field.includes(deferredQuery),
+        ),
+      }))
+      .filter((entry) => entry.priority !== -1)
+      .sort((a, b) => a.priority - b.priority);
+  }, [deferredQuery]);
 
   return (
-    <Row gutter={[16, 16]}>
-      {sortedData.map((item) => (
-        <Col
-          key={item.factionKey}
-          xs={24}
-          sm={24}
-          md={12}
-          lg={8}
-          xl={8}
-          xxl={6}
-        >
-          <Faction
-            imageSrc={`./Factions/${item.factionImageName || item.factionName}.png`}
-            typeImageSrc={`./Icons/FactionTypes/${item.factionType}.png`}
-            descriptionProps={item}
-          />
-        </Col>
-      ))}
-    </Row>
+    <>
+      <Input
+        addonBefore="Search"
+        placeholder="By name, alias, type, deity, ally, enemy..."
+        value={searchQuery}
+        onChange={(event) => setSearchQuery(event.target.value)}
+        className="mb-4"
+      />
+
+      {filteredData.length === 0 ? (
+        <Empty description={`No factions found matching "${searchQuery}"`} />
+      ) : (
+        <Row gutter={[16, 16]}>
+          {filteredData.map(({ faction }) => (
+            <Col
+              key={faction.factionKey}
+              xs={24}
+              sm={24}
+              md={12}
+              lg={8}
+              xl={8}
+              xxl={6}
+            >
+              <Faction
+                imageSrc={`./Factions/${faction.factionImageName || faction.factionName}.png`}
+                typeImageSrc={`./Icons/FactionTypes/${faction.factionType}.png`}
+                descriptionProps={faction}
+              />
+            </Col>
+          ))}
+        </Row>
+      )}
+    </>
   );
 }
 
 // Page component
-export default function FactionsContent() {
+export default function FactionsContent() {  
   // Prepare chart data by summing alignment values across all factions
   const alignmentKeyMap: Record<string, string> = {
     good: "Good",

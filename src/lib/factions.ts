@@ -9,6 +9,7 @@ export interface DataType {
   factionAllies: string[];
   factionDetail: string[];
   factionHQ: string;
+  factionProfessionReq?: string;
   factionKey: number;
   factionImageName?: string;
   alignmentValues?: number[];

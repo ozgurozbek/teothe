@@ -1,5 +1,5 @@
 import { Typography, Image, Tooltip, Space, Card, Divider } from "antd";
-import { useState } from "react";
+import { memo, useState } from "react";
 import DeityPopover from "@/components/deities/DeityPopover";
 import { AlignmentRadar } from "../AlignmentChart";
 import FactionPopover from "./FactionsPopover";
@@ -12,7 +12,7 @@ const alignmentData: Record<
 
 const { Title } = Typography;
 
-export default function Faction({
+function Faction({
   imageSrc,
   typeImageSrc,
   descriptionProps,
@@ -96,16 +96,12 @@ export default function Faction({
         <Divider />
 
         {descriptionProps.factionAliases.length > 0 && (
-          <p>
-            Alias{descriptionProps.factionAliases.length > 1 ? "es" : ""}:{" "}
-            {descriptionProps.factionAliases.join(", ")}
-          </p>
+          <p><strong>Alias{descriptionProps.factionAliases.length > 1 ? "es" : ""}:</strong> {descriptionProps.factionAliases.join(", ")}</p>
         )}
 
         {descriptionProps.factionAllies.length > 0 && (
           <p>
-            Allies:{" "}
-            {descriptionProps.factionAllies.map((name, index) => (
+            <strong>All{descriptionProps.factionAllies.length > 1 ? "ies" : "y"}:</strong> {descriptionProps.factionAllies.map((name, index) => (
               <span key={`${name}-${index}`}>
                 {index > 0 && ", "}
                 <FactionPopover factionName={name} />
@@ -116,8 +112,7 @@ export default function Faction({
 
         {descriptionProps.factionEnemies.length > 0 && (
           <p>
-            Enemies:{" "}
-            {descriptionProps.factionEnemies.map((name, index) => (
+            <strong>Enem{descriptionProps.factionEnemies.length > 1 ? "ies" : "y"}:</strong> {descriptionProps.factionEnemies.map((name, index) => (
               <span key={`${name}-${index}`}>
                 {index > 0 && ", "}
                 <FactionPopover factionName={name} />
@@ -126,13 +121,9 @@ export default function Faction({
           </p>
         )}
 
-        {descriptionProps.factionDeity && (
-          <p>
-            Deity: <DeityPopover name={descriptionProps.factionDeity} />
-          </p>
-        )}
-
-        {descriptionProps.factionHQ && <p>HQ: {descriptionProps.factionHQ}</p>}
+        {descriptionProps.factionDeity && (<p><strong>Deity:</strong> <DeityPopover name={descriptionProps.factionDeity} /></p>)}
+        {descriptionProps.factionHQ && <p><strong>HQ:</strong> {descriptionProps.factionHQ}</p>}
+        {descriptionProps.factionProfessionReq?.trim() && (<p><strong>Attracts:</strong> {descriptionProps.factionProfessionReq}</p>)}
 
         <Divider />
 
@@ -173,3 +164,5 @@ export default function Faction({
     </div>
   );
 }
+
+export default memo(Faction);
