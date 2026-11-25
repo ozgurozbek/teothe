@@ -48,7 +48,7 @@ export default function PantheonCon({
   const secondBoundary = (shares[0] + shares[1]) * 100;
 
   // Diagonal inclination.
-  const angle = 5;
+  const angle = 0; //5 is good too but can't be bothered centering it.
 
   const clips = [
     `polygon(
@@ -114,7 +114,7 @@ export default function PantheonCon({
                   clipPath: clips[index],
                   transition: "clip-path 500ms ease",
                   cursor: "pointer",
-                  zIndex: hovered === index ? 2 : 1,
+                  // zIndex: hovered === index ? 2 : 1,
                 }}
               >
                 <img

@@ -407,6 +407,10 @@
           "description": "Patron of the subtle sensory experiences through which the world is perceived. The intimate connection between scent, memory, emotion, and place... Followers worship her through intoxicants, incense, perfumes, scented gardens, and ceremonies designed to preserve or evoke important memories."
         },
         {
+          "id": "nizi",
+          "name": "Sefe"
+        },
+        {
           "id": "lara_navye",
           "image": "Lara Navye.png",
           "description": "Patron of motherhood. They represent affection, fertility, playfulness, and the protection of the young. Followers worship her through celebrations for children, gifts between loved ones and rituals asking for healthy families and safe childhoods."
@@ -1293,37 +1297,58 @@
       ]
     }
   },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
+  { 
+    "id": "yesssikuwei",
+    "system": {
+      "name": "Yesssikuwei",
+      "description": [
+        ""
+      ],
+      "species": [],
+      "deities": [
+        {
+          "id": "overworld",
+          "name": "",
+          "description": ""
+        },
+        {
+          "id": "justice",
+          "name": "",
+          "description": ""
+        },
+        {
+          "id": "time",
+          "name": "",
+          "description": ""
+        },
+        {
+          "id": "sickle",
+          "name": "war",
+          "description": ""
+        },
+        {
+          "id": "underworld",
+          "name": "",
+          "description": ""
+        },
+        {
+          "id": "deception",
+          "name": "",
+          "description": ""
+        },
+        {
+          "id": "glutton",
+          "name": "something calling",
+          "description": ""
+        },
+        {
+          "id": "scale",
+          "name": "progress",
+          "description": ""
+        }
+      ]
+    }
+  },
   {
     "id": "drow_redeemed_pantheon",
     "system": {
@@ -1337,40 +1362,37 @@
       "deities": [
         {
           "id": "yr'snn",
-          "description": "God of elves, creation, artistry, arcane mastery, and the possibility of becoming something greater than one's origins. To redeemed drow, Yr'Snn is not a god who simply absolves the past. He represents the unfinished work of the self, demanding that those who seek acceptance demonstrate it through what they create and how they live. Followers worship him by creating art, mastering crafts and magic, repairing what was damaged, teaching others, and dedicating works to those they once harmed.",
+          "description": "Represents the possibility of becoming something greater than one's origins.",
           "stance": "patron"
         },
         {
           "id": "xua",
-          "description": "Goddess of secrets, strategy, stealth, and knowledge deliberately kept from those who would abuse it. Redeemed drow reject the idea that secrecy exists solely for manipulation, instead treating discretion as a means of protecting vulnerable people and preserving dangerous knowledge until it can be used responsibly. Followers worship Xua through silent prayers, information-gathering, protecting confidences, strategic exercises, and refusing to reveal another person's secret merely for personal advantage."
+          "description": "Represents rejecting the idea that secrecy exists solely for manipulation, instead treating discretion as a means of protecting vulnerable people and preserving dangerous knowledge until it can be used responsibly."
         },
         {
           "id": "wugv",
-          "description": "Goddess of numbers, patterns, runes, and the hidden structures through which knowledge can be preserved. Among redeemed drow, Wugv represents disciplined thought: a mind trained to recognize patterns rather than surrendering to impulse or inherited dogma. Followers worship her through rune carving, mathematics, cryptography, magical notation, careful record-keeping, and the preservation of knowledge that would otherwise be lost."
+          "description": "Represents a disciplined mind trained to recognize patterns rather than surrendering to impulse or inherited dogma."
         },
         {
           "id": "ayrugcumoak",
-          "description": "Goddess of knowledge, memory, research, and the preservation of truth. Ayrugcumoak teaches that redemption requires remembering honestly rather than rewriting history into something more comfortable. Her followers preserve the names of victims, record the history of the Cult and its fall, maintain archives, investigate forgotten events, and make knowledge available to those genuinely seeking it. Worship is performed through study, archival work, testimony, and the deliberate preservation of uncomfortable truths."
+          "description": "Represents remembering honestly rather than rewriting history into something more comfortable."
         },
         {
           "id": "gud",
-          "description": "God of disciplined war, training, courage, and self-improvement. Gud teaches that strength is valuable only when placed under conscious control, making him particularly important to drow who must learn to distinguish discipline from domination. Followers worship him through martial training, controlled combat, physical discipline, protecting others, and voluntarily undertaking difficult challenges designed to expose and overcome personal weaknesses."
+          "description": "Represents control to distinguish discipline from domination."
         },
         {
           "id": "naahv",
-          "description": "God of death, judgment, consequence, and the final accounting of a life. Naahv teaches that redemption does not require pretending that past actions never happened. The dead cannot be restored merely by regret, and those who caused suffering must accept consequences without demanding absolution. Followers worship him through funerary rites, remembrance of the dead, acts of restitution, confession, and ceremonies in which individuals publicly acknowledge wrongs they have committed."
+          "description": "Represents consequences without demanding absolution."
         },
         {
-          "id": "zerthimon",
-          "name": "Zerthimon",
-          "description": "The githzerai philosopher and spiritual teacher who rejected domination and taught that freedom begins with mastery of the self. To redeemed drow, Zerthimon represents the possibility of breaking a culture's inherited chains without replacing them with another form of tyranny. His teachings are especially influential among those struggling against old instincts of obedience, cruelty, or domination. Followers worship through meditation, disciplined self-examination, resisting coercion, and helping others free themselves from oppressive systems."
+          "id": "zejnafil",
+          "name": "Zejn Af'il",
+          "description": "The hermaphroditical drow spiritual teacher who rejected domination and taught that freedom begins with mastery of the self. To redeemed drow, theirs represents the possibility of breaking a culture's inherited chains without replacing them with another form of tyranny. Their teachings are especially influential among those struggling against old instincts of obedience, cruelty, or domination."
         }
       ]
     }
   },
-  
-  
-  
   {
     "id": "half_orc_pantheon",
     "system": {
@@ -1490,29 +1512,57 @@
       "deities": [
         {
           "id": "xua",
-          "description": "Goddess of shadows, secrecy, stealth, manipulation, and information deliberately kept from others. Xua teaches that knowledge becomes power only when its owner decides who is permitted to possess it. She regards exposure as a form of surrender and considers those who reveal everything about themselves to have abandoned one of their greatest weapons. Followers worship Xua through whispered prayers, secret names, shadow rites, espionage trials, concealed offerings, and oaths that are never written down.",
           "stance": "patron"
         },
         {
-          "id": "pwazo",
-          "description": "Goddess of flame, tyranny, ambition, conquest, and the Underworld. Pwazo believes authority exists to be exercised rather than justified, and that a ruler who cannot inspire fear will eventually become someone else's subject. Her rivalry with Xua is ancient: Xua believes the strongest power is the power nobody can see, while Pwazo believes hidden power is ultimately powerless unless it can command openly. Followers worship Pwazo through fire ceremonies, demonstrations of obedience, ritual contests for rank, and offerings burned before her symbols."
+          "id": "pwazo"
         },
         {
-          "id": "wodroh",
-          "description": "God of murder, torture, slavery, and deliberate cruelty. Wodroh teaches that killing is most sacred when it is intentional, personal, and irreversible. He despises indiscriminate destruction because meaningless death proves nothing about the killer. His priests therefore cultivate murder as a craft, preserving names, methods, trophies, and stories of those they have deliberately ended. Followers worship through blood rites, assassination, ritual executions, and the presentation of trophies from worthy victims."
+          "id": "wodroh"
         },
         {
-          "id": "yrchenn",
-          "description": "Goddess of the deep sea, fear, punishment, and consequences beyond mortal control. The Drow interpretation of Yrchenn is not primarily concerned with sailors or oceans but with the terror of knowing that something greater than oneself may be watching from beneath an apparently empty surface. She is frequently invoked when punishment must be absolute and escape impossible. Followers worship through sacrifices cast into underground waters, fearful prayers, acts of restitution, and offerings made before entering places from which they may not return."
+          "id": "yrchenn"
         },
         {
           "id": "drow_ascendant",
           "name": "The Ascendant",
-          "description": "A new god of self-made power, ambition, personal transformation, and the refusal to remain in an assigned place. The Ascendant teaches that birth determines circumstance but never determines worth, and therefore appeals to ambitious Drow who seek to overturn their station. Xua considers this doctrine useful but dangerous, while Pwazo considers it an insult to hierarchy itself. Followers worship through personal trials, abandoning inherited privileges, defeating a stronger rival, and publicly declaring a goal that they intend to achieve regardless of opposition."
+          "description": "A god of ambition, personal transformation, and the refusal to remain in an assigned place. The Ascendant teaches that birth determines circumstance but never determines worth, and therefore appeals to ambitious Drow who seek to overturn their station.",
+          "stance": "enemy"
         }
       ]
     }
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
   {
     "id": "fey_courts",
     "system": {
@@ -1633,9 +1683,9 @@
           "description": "A new deity of thresholds, distant signals, planar passages, and the faint evidence that something exists beyond the known horizon. The Astral Lantern is less interested in understanding the universe than in proving that there is more to understand. Followers worship by maintaining beacons, sending signals into distant planes, lighting lamps before planar journeys, and recording unexplained lights or messages."
         },
         {
-          "id": "meralith",
-          "name": "Meralith",
-          "description": "A false goddess of prophecy and future memory whose followers believe that visions of the future are memories arriving before the events that created them. Meralith's apparent prophecies have occasionally been accurate, but acting upon them can become the very cause of what was supposedly foretold. Astral scholars disagree over whether her cult is encountering a genuine temporal phenomenon or merely constructing elaborate patterns from coincidence. Followers worship through recording dreams, comparing predictions against events, preserving visions, and deliberately testing whether foreknowledge changes outcomes."
+          "id": "mehadrith",
+          "name": "Mehadrith",
+          "description": "A false goddess of prophecy and future memory whose followers believe that visions of the future are memories arriving before the events that created them. Mehadrith's apparent prophecies have occasionally been accurate, but acting upon them can become the very cause of what was supposedly foretold. Astral scholars disagree over whether her cult is encountering a genuine temporal phenomenon or merely constructing elaborate patterns from coincidence. Followers worship through recording dreams, comparing predictions against events, preserving visions, and deliberately testing whether foreknowledge changes outcomes."
         }
       ]
     }
@@ -1684,9 +1734,9 @@
           "description": "The Shadow interpretation of Zharathuun is the terrifying possibility of complete oblivion, where neither soul, memory, consequence, nor identity survives. Shadow priests do not normally worship Zharathuun for favour. They study and confront the concept of oblivion so that fear of it does not become an excuse to violate the natural order. Followers worship through vigils of silence, contemplation of mortality, protective rites against madness, and ceremonies in which the names of the dead are recited specifically to oppose oblivion."
         },
         {
-          "id": "veyran",
-          "name": "Veyra",
-          "description": "A goddess of divine hunger, deprivation, sacrifice, and the fear that gods can starve when mortals stop worshipping them. Veyra teaches that prayer is not devotion but sustenance, and that refusing to worship is equivalent to murdering a god. In truth, Veyra is a spiritual parasite that intercepts worship intended for other deities and feeds upon it, gradually weakening the gods her followers believe they are protecting. Her cult worships through obsessive prayer, redirected offerings, collecting abandoned idols, and persuading others that silence will cause divine death."
+          "id": "vukuat",
+          "name": "Vu Kuat",
+          "description": "A goddess of divine hunger, deprivation, sacrifice, and the fear that gods can starve when mortals stop worshipping them. Vu Kuat teaches that prayer is not devotion but sustenance, and that refusing to worship is equivalent to murdering a god. In truth, Vu Kuat is a spiritual parasite that intercepts worship intended for other deities and feeds upon it, gradually weakening the gods her followers believe they are protecting. Her cult worships through obsessive prayer, redirected offerings, collecting abandoned idols, and persuading others that silence will cause divine death."
         }
       ]
     }
