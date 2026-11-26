@@ -150,8 +150,8 @@
     "quote": "For honor, for sacrifice, for the forge"
   },
   {
-    "id": "astral elf",
-    "image": "astral_elf.png",
+    "id": "astral-elf",
+    "image": "astral-elf.png",
     "content": "Astral elves are elven wanderers shaped by long ages among the Astral Plane's silver void, where time, distance, and starlight feel different from the mortal world.",
     "quote": "The stars are not distant lights. They are the roads we have not walked yet."
   },
@@ -294,8 +294,8 @@
     "quote": "A shadow is not the absence of a life. It is proof that something stood in the light."
   },
   {
-    "id": "simic hybrid",
-    "image": "simic_hybrid.png",
+    "id": "simic-hybrid",
+    "image": "simic-hybrid.png",
     "content": "Simic hybrids are people altered through experimental biomancy, carrying animal adaptations that reflect ambitious efforts to improve life through magical science.",
     "quote": "The body is not a finished work. It is a question still being tested."
   },
@@ -306,8 +306,8 @@
     "quote": "I have no need for a map. I need to know what is over there."
   },
   {
-    "id": "thri kreen",
-    "image": "thri_kreen.png",
+    "id": "thri-kreen",
+    "image": "thri-kreen.png",
     "content": "Thri-kreen are mantis-like nomads with alien body language, keen survival instincts, and a communal outlook that may differ sharply from humanoid customs.",
     "quote": "Words are slow. Watch the hands, the stillness, and the direction of the hunt."
   },
@@ -330,14 +330,14 @@
     "quote": "Yesterday I knew what I was. Today I know what I might become."
   },
   {
-    "id": "yuan ti",
-    "image": "yuan_ti.png",
+    "id": "yuan-ti",
+    "image": "yuan-ti.png",
     "content": "Yuan-ti are serpent-descended people whose cultures vary widely, from secretive hierarchies to individuals who reject inherited expectations and forge their own identities.",
     "quote": "Blood may carry a history. It does not write the next line for you."
   },
   {
-    "id": "wood elf",
-    "image": "wood_elf.png",
+    "id": "wood-elf",
+    "image": "wood-elf.png",
     "content": "Wood elves are elves closely tied to deep forests, valuing practical skill, independence, and a spiritual relationship with living landscapes.",
     "quote": "The forest does not need a king. It needs people who know when to leave it alone."
   },

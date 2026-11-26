@@ -6,7 +6,7 @@
       "description": [
         "The Void Faith was always prominent in the eyes of the ones that saw the incomprehensible. It often played a big role in cults forming and people trying to decipher the signs, however often at the cost of their sanity and turning to the abyss for an answer."
       ],
-      "species": [],
+      "species": ["human"],
       "deities": [
         {
           "id": "zharathuun",
@@ -168,6 +168,7 @@
         "The Johke Pantheon represents the diverse spiritual traditions of those who seek understanding through instinct, transformation, exploration, and the mysteries of existence."
       ],
       "species": [
+        "johke",
         "human",
         "half-elf",
         "half-orc",
@@ -562,7 +563,7 @@
       "description": [
         "The Tarnished is a named tradition with a broad roster of divine figures. The source records its membership but provides little doctrine, ritual, or species attribution, so this entry preserves that roster without inventing a single orthodoxy."
       ],
-      "species": [],
+      "species": ["eladrin", "goblin"],
       "deities": [
         {
           "id": "yr'snn",
@@ -645,7 +646,7 @@
       "description": [
         "The source identifies Spina and Jenelius Londste as the two figures in this woodland tradition. Its fuller rituals are not documented; the descriptions retain a nature-centred interpretation consistent with the wider Teothean elf material."
       ],
-      "species": ["wood_elf"],
+      "species": ["wood-elf"],
       "deities": [
         {
           "id": "spina",
@@ -832,7 +833,7 @@
       "description": [
         "Rather than naming individual gods, this source section lists four spiritual principles: the life cycle, sacrifice, family, and acceptance of mortality. They are represented here as non-personified tenets so the website can display the material without treating them as established deities."
       ],
-      "species": [],
+      "species": ["locathah", "simic-hybrid"],
       "deities": [
         {
           "id": "life_cycle",
@@ -1042,7 +1043,7 @@
       "description": [
         "The Reprieved Faith gathers an eclectic roster under Naahv and alongside figures associated with death, survival, shadow, healing, and difficult renewal. The source supplies the names but does not establish a single species or detailed common liturgy."
       ],
-      "species": [],
+      "species": ["duskling", "kalashtar"],
       "deities": [
         {
           "id": "naahv",
@@ -1110,7 +1111,7 @@
       "description": [
         "The Faith of the Adamant places Radu at its head and honours a wide set of deities connected to achievement, law, craft, memory, justice, protection, and disciplined action. Repeated names in the source roster have been deduplicated here."
       ],
-      "species": [],
+      "species": ["warforged"],
       "deities": [
         {
           "id": "radu",
@@ -1169,7 +1170,7 @@
       "description": [
         "The First Faith is divine induction. Pilgrims of Teothe have organised around Mceeju and a lineage of divine and legendary figures."
       ],
-      "species": [],
+      "species": ["human", "elf", "dwarf"],
       "deities": [
         {
           "id": "mceeju",
@@ -1304,11 +1305,11 @@
       "description": [
         ""
       ],
-      "species": [],
+      "species": ["yuan-ti","simic-hybrid"],
       "deities": [
         {
-          "id": "overworld",
-          "name": "",
+          "id": "cyaxo",
+          "name": "overworld",
           "description": ""
         },
         {
@@ -1356,7 +1357,7 @@
       "description": [
         "The Redeemed Drow Pantheon emerged among drow who rejected the Cult and sought a different answer to what it means to be drow. Its central belief is that a person's origin does not determine their worth. A past shaped by cruelty can be acknowledged without being obeyed, and redemption is demonstrated through what one chooses to build, protect, and become.",
         "The faith therefore treats transformation as a lifelong discipline rather than a declaration of innocence. Its followers are expected to confront the harm they have caused, repair what they can, cultivate useful skills, protect those who would once have been considered enemies, and accept that forgiveness cannot be demanded. Worship is consequently practical: service, study, training, craftsmanship, remembrance, restitution, and difficult acts of mercy are all considered forms of prayer.",
-        "The pantheon also maintains an unusual relationship with Yr'Snn. Redeemed drow do not believe that simply claiming his name erases their history. They instead seek to prove that the creativity, discipline, and capacity for creation attributed to the elves can exist within them as well. Acceptance is hoped for, but never presumed."
+        "The pantheon also maintains an unusual relationship with Yr'Snn. Redeemed drow do not believe that simply claiming his name erases their history. They instead seek to prove that the creativity, discipline, and capacity for creation attributed to the elves can exist within them as well. Acceptance is hoped for, but never presumed.","To redeemed drow, Yr'Snn is not a god who simply absolves the past. He represents the unfinished work of the self, demanding that those who seek acceptance demonstrate it through what they create and how they live. Followers worship him by creating art, mastering crafts and magic, repairing what was damaged, teaching others, and dedicating works to those they once harmed."," Followers worship Xua through silent prayers, information-gathering, protecting confidences, strategic exercises, and refusing to reveal another person's secret merely for personal advantage."," Followers worship wugv through rune carving, mathematics, cryptography, magical notation, careful record-keeping, and the preservation of knowledge that would otherwise be lost.","Ayrugcumoak followers preserve the names of victims, record the history, and investigate forgotten events.","Followers worship Gud through voluntarily undertaking difficult challenges designed to expose and overcome personal weaknesses.","Followers worship Naahv through funerary rites, remembrance of the dead, acts of restitution, confession, and ceremonies in which individuals publicly acknowledge wrongs they have committed.","",""
       ],
       "species": ["drow"],
       "deities": [
@@ -1610,7 +1611,7 @@
         "The Verdant Pantheon teaches that existence matters because every living thing participates in a system larger than itself. No creature exists independently: predator requires prey, forest requires decay, settlements require land, and people require the ecosystems they routinely damage. The central religious question is therefore not how much humanity or elvenkind can create, but how much life can flourish without one form of life consuming the rest.",
         "The faith consequently treats ordinary survival as sacred work. Farming, hunting, forestry, animal husbandry, gathering, building, and even controlled burning can become religious acts when performed with awareness of their consequences. Verdant worshippers do not consider nature untouched by civilization to be automatically holy, nor civilization automatically corrupt. Their concern is whether the relationship remains sustainable."
       ],
-      "species": ["wood_elf", "lythari", "elf", "half-elf"],
+      "species": ["lythari", "elf", "half-elf", "wood_elf"],
       "deities": [
         {
           "id": "verdant_hearth",
@@ -1654,7 +1655,7 @@
         "The Astral Pantheon teaches that existence matters because reality is immense enough that no single lifetime can comprehend it. Ignorance is not shameful, but refusing to investigate what can be learned is considered a form of spiritual laziness. The universe is treated as something that can be measured, mapped, questioned, and gradually understood.",
         "Astral religion therefore turns scholarship into ordinary religious practice. Star charts, mathematics, navigation, magical research, historical records, planar travel, observatories, and long-term experiments all serve devotional purposes. The faithful accept that some questions may never be answered, but consider the pursuit of those answers meaningful regardless."
       ],
-      "species": ["astral_elf", "avariel", "elf"],
+      "species": ["astral-elf", "avariel", "elf"],
       "deities": [
         {
           "id": "wusor",
@@ -1698,7 +1699,7 @@
         "The Shadow Pantheon teaches that existence matters because everything eventually leaves something behind. A life may end, a body may disappear, and a civilization may collapse, but names, memories, consequences, and relationships can persist. Death is therefore not regarded as an enemy to defeat but as a boundary that gives remembrance its importance.",
         "Shadow religion is quiet and practical. Its followers maintain graves, preserve names, record family histories, protect secrets entrusted to them, comfort mourners, and oppose forms of undeath that deny the passage of the dead. Their central concern is not darkness itself but what remains when the light has gone."
       ],
-      "species": ["shadar_kai", "elf"],
+      "species": ["shadar-kai", "elf"],
       "deities": [
         {
           "id": "catequil",
@@ -1749,7 +1750,7 @@
         "The Tidal Pantheon teaches that existence matters because nothing survives alone. Every living thing depends upon cycles larger than itself: tides feed shores, rivers feed seas, prey feeds predators, rain returns water to land, and generations inherit routes established by those before them. The sea is therefore not simply a domain to conquer but the clearest example of a world sustained through dependence, movement, and surrender.",
         "Tidal worship is woven into ordinary survival. Fishing, diving, navigation, shipbuilding, childbirth, funerals, storms, migration, and the distribution of food all have religious significance. The faithful do not expect the sea to be kind. They consider gratitude meaningful precisely because the provider can also take everything away."
       ],
-      "species": ["sea_elf", "dargonesti", "dimernesti", "merfolk"],
+      "species": ["dimernesti", "dargonesti", "merfolk"],
       "deities": [
         {
           "id": "yrchenn",
@@ -1800,20 +1801,87 @@
       "species": ["genasi"],
       "deities": [
         {
-          "id": "cfofb",
+          "id": "primordial_fire",
+          "name": "Primordial Ruler of Fire",
           "description": "Elemental origin and primal force. Genasi trace their existence to elemental bloodlines and divine creation forges.",
           "stance": "patron"
         },
         {
-          "id": "wusor",
-          "description": "Magical creation and hidden knowledge. The Magical Forge that created genasi is considered a divine mystery, and some seek to restore it."
+          "id": "primordial_earth",
+          "name": "Primordial Ruler of Earth",
+          "description": "Magical creation and hidden knowledge. The Magical Forge that created genasi is considered a divine mystery, and some seek to restore it.",
+          "stance": "patron"
         },
         {
-          "id": "pwazo",
-          "description": "Fire, transformation, and destructive creation. Fire is both creator and destroyer."
+          "id": "primordial_water",
+          "name": "Primordial Ruler of Water",
+          "description": "Fire, transformation, and destructive creation. Fire is both creator and destroyer.",
+          "stance": "patron"
         },
         {
-          "id": "cyaxo",
+          "id": "primordial_air",
+          "name": "Primordial Ruler of Air",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces.",
+          "stance": "patron"
+        },
+        {
+          "id": "ruler_ice",
+          "name": "ice",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_magma",
+          "name": "magma",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_ooze",
+          "name": "ooze",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_smoke",
+          "name": "smoke",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_lightning",
+          "name": "lightning",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_mineral",
+          "name": "mineral",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_radiance",
+          "name": "radiance",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_vacuum",
+          "name": "vacuum",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_dust",
+          "name": "dust",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_ash",
+          "name": "ash",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_salt",
+          "name": "salt",
+          "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
+        },
+        {
+          "id": "ruler_steam",
+          "name": "steam",
           "description": "Earth, water, nature, and balance. Represents elemental harmony and the idea that elements are living relationships rather than simple forces."
         }
       ]
