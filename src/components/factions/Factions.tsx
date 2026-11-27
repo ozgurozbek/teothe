@@ -94,11 +94,9 @@ function Faction({
         </Space>
 
         <Divider />
-
         {descriptionProps.factionAliases.length > 0 && (
           <p><strong>Alias{descriptionProps.factionAliases.length > 1 ? "es" : ""}:</strong> {descriptionProps.factionAliases.join(", ")}</p>
         )}
-
         {descriptionProps.factionAllies.length > 0 && (
           <p>
             <strong>All{descriptionProps.factionAllies.length > 1 ? "ies" : "y"}:</strong> {descriptionProps.factionAllies.map((name, index) => (
@@ -121,10 +119,9 @@ function Faction({
           </p>
         )}
 
-        {descriptionProps.factionDeity && (<p><strong>Deity:</strong> <DeityPopover name={descriptionProps.factionDeity} /></p>)}
-        {descriptionProps.factionHQ && <p><strong>HQ:</strong> {descriptionProps.factionHQ}</p>}
+        {descriptionProps.factionDeity && (<p><strong>Favoured Deity:</strong> <DeityPopover name={descriptionProps.factionDeity} /></p>)}
+        {descriptionProps.factionHQ && <p><strong>Base of Operations:</strong> {descriptionProps.factionHQ}</p>}
         {descriptionProps.factionProfessionReq?.trim() && (<p><strong>Attracts:</strong> {descriptionProps.factionProfessionReq}</p>)}
-
         <Divider />
 
         {descriptionProps.factionDetail.map((line, index) => (
