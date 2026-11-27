@@ -838,6 +838,7 @@
         {
           "id": "life_cycle",
           "name": "Life Cycle",
+          "image": "Life Cycle.jpg",
           "description": "A non-personified spiritual principle: life belongs to natural cycles and returns to the world that sustains it."
         },
         {
@@ -936,6 +937,7 @@
         {
           "id": "the_lunar_wells",
           "name": "The Lunar Wells",
+          "image": "Lunar Well.png",
           "stance": "patron",
           "description": "Birth, transformation, sacrifice, and continuation of life. The Lunar Wells are considered gateways between the physical and spiritual worlds, representing the connection between sacrifice and renewal."
         },
@@ -1286,6 +1288,7 @@
         {
           "id": "the_unanswered",
           "name": "The Unanswered",
+          "image": "KuoToa God.jpg",
           "description": "An abyssal presence formed when the Kuo-Toa called for salvation. It fueled their collective belief.",
           "stance": "patron"
         },
@@ -1616,6 +1619,7 @@
         {
           "id": "verdant_hearth",
           "name": "The Verdant Hearth",
+          "image": "Verdant.png",
           "description": "A new goddess of communal survival, seed stores, shelter, and the quiet labour that allows a community to endure winter. She is not concerned with wilderness or conquest but with the fact that ecosystems alone do not feed a village unless someone stores grain, repairs roofs, tends children, and prepares for scarcity. Followers worship through communal meals, maintaining food stores, repairing homes, caring for the elderly, and ensuring that no member of the settlement enters winter without shelter.",
           "stance": "patron"
         },
@@ -1802,6 +1806,7 @@
       "deities": [
         {
           "id": "primordial_fire",
+          "image": "Primordials.jpg",
           "name": "Primordial Ruler of Fire",
           "description": "Elemental origin and primal force. Genasi trace their existence to elemental bloodlines and divine creation forges.",
           "stance": "patron"
@@ -1895,7 +1900,7 @@
         "The Changeling Pantheon is a faith centered around transformation, identity, and the freedom to exist beyond a single form. Changelings believe that the self is not defined by appearance, but by the experiences, choices, and identities they embrace throughout their lives.",
         "The Traveller is the central figure of this tradition, believed to have protected the first Msabvu and gifted them the Traveller's Cloak. Through this blessing, changelings gained the ability to survive without a fixed identity, though the gift also caused fear and misunderstanding among others."
       ],
-      "species": ["changeling"],
+      "species": ["changeling","shifter"],
       "deities": [
         {
           "id": "traveller",
